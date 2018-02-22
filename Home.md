@@ -1,6 +1,5 @@
 # Blueprint41
-
-## An Object Graph Mapper for CSharp and Neo4j. 
+An Object Graph Mapper for CSharp and Neo4j. 
 
 It has support for defining the object model as a schema. 
 It support refactor scripts written in CSharp, which you can add to your project. 
