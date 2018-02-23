@@ -7,5 +7,9 @@ When you run your program and the graph is of an older version, the upgrade scri
 It also support generation of type-safe data objects, so you know at compile time if your code is compatible with the latest upgrades.
 
 ### Getting the Library
+Blueprint41 ships as a Nuget package.	
+	
+To install it, run `Install-Package Blueprint41 -Version 1.0.7` in the NuGet Package Manager Console.
+Whenever theres a new code pused to the centran source repository, the NugGet package is automatically updated.
 
 ### Documentation
