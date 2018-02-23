@@ -10,6 +10,6 @@ It also support generation of type-safe data objects, so you know at compile tim
 Blueprint41 ships as a Nuget package.	
 	
 To install it, run `Install-Package Blueprint41 -Version 1.0.7` in the NuGet Package Manager Console.
-Whenever theres a new code pused to the centran source repository, the NugGet package is automatically updated.
+Whenever theres a new code pused to the central source repository, the NugGet package is automatically updated.
 
 ### Documentation
