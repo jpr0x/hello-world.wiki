@@ -8,3 +8,4 @@ You can get started using Blueprint41 by following these step-by-step tutorials.
 * [Creating a new project based on Blueprint41 project template](#)
 * [Creating a HelloWorld console application](#)
 * [Creating a HelloWorld Entity with Blueprint41](#)
+* [Generating codes by running T4 custom tool](#)
