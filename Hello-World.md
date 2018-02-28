@@ -16,4 +16,4 @@ Begin by creating a simple "Hello World" console application. Follow these steps
 
 ![Blueprint41 Solution](https://github.com/j-prox/hello-world/blob/master/02-SolutionFiles.png?raw=true)
 
-On `Datastore` project, contains a class `MyDatastore` which inherits from `Blueprint41`'s `DatastoreModel`. On `Datastore.Generated` project, contains folders and files.
+The `Datastore` project contains a class `MyDatastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `Datastore.Generated` project contains folders (Entities, Nodes, Relationships) and files (Generate.tt and System.CodeDom.dll).
