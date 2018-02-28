@@ -3,7 +3,7 @@ This topic contains a step-by-step introduction to building a simple C# .NET con
 
 ## Prerequisites
 * Get Blueprint41 on [NuGet](https://www.nuget.org/packages/Blueprint41/).
-* Install the [Blueprint41 extension](https://www.nuget.org/packages/Blueprint41/) for Visual Studio project template.
+* Install the [Blueprint41 extension](#) for Visual Studio project template.
 
 ## A simple Hello World application
 Begin by creating a simple "Hello World" console application. Follow these steps:
