@@ -12,7 +12,7 @@ Begin by creating a simple "Hello World" console application. Follow these steps
 
 ![New Project](https://github.com/j-prox/hello-world/blob/master/01-NewProject.png?raw=true)
 
-2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `Datastore` and `Datastore.Generated` and it already has a reference on Blueprint41 NuGet package. 
+2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `Datastore` and `Datastore.Generated` and it already has a Blueprint41 NuGet package reference. 
 
 ![Blueprint41 Solution](https://github.com/j-prox/hello-world/blob/master/02-SolutionFiles.png?raw=true)
 
