@@ -11,5 +11,3 @@ Blueprint41 ships as a NuGet package.
 	
 To install it, run `Install-Package Blueprint41 -Version 1.0.7` in the NuGet Package Manager Console.
 Whenever there's a new code pushed to the central source repository, the NugGet package is automatically updated.
-
-### Get Started
