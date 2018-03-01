@@ -6,7 +6,7 @@ This topic contains a step-by-step introduction to building a simple C# .NET con
 * Install the [Blueprint41 extension](#) for Visual Studio project template.
 
 ## A simple Hello World application
-Begin by creating a simple "Hello World" console application. Follow these steps:
+Begin by creating a "Hello World" project solution. Follow these steps:
 
 1. Launch Visual Studio 2017. Select **File > New > Project** from the menu bar. In the _New Project*_ dialog, select the **Visual C#** node. Then select the **Blueprint41** project template. In the **Name** text box, type "HelloWorld". Select the **OK** button.
 
@@ -16,4 +16,6 @@ Begin by creating a simple "Hello World" console application. Follow these steps
 
 ![Blueprint41 Solution](https://github.com/j-prox/hello-world/blob/master/02-SolutionFiles.png?raw=true)
 
-The `Datastore` project contains a class `MyDatastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `Datastore.Generated` project contains folders (Entities, Nodes, Relationships) and files (Generate.tt and System.CodeDom.dll).
+   The `Datastore` project contains a class `MyDatastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `Datastore.Generated` project contains folders (Entities, Nodes, Relationships) and files (Generate.tt and System.CodeDom.dll).
+
+3. Add new project "Hello World" console application. Select **File > Add > New Project** from the menu bar. In the _New Project*_ dialog, select the **Visual C#** node. Then select the **Console App (.NET Framework)** project template. In the **Name** text box, type "HelloWorld". Select the **OK** button.
