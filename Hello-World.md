@@ -19,3 +19,5 @@ Begin by creating a "Hello World" project solution. Follow these steps:
    The `Datastore` project contains a class `MyDatastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `Datastore.Generated` project contains folders (Entities, Nodes, Relationships) and files (Generate.tt and System.CodeDom.dll).
 
 3. Add new project "Hello World" console application. Select **File > Add > New Project** from the menu bar. In the _New Project*_ dialog, select the **Visual C#** node. Then select the **Console App (.NET Framework)** project template. In the **Name** text box, type "HelloWorld". Select the **OK** button.
+
+![Add New Project](https://github.com/j-prox/hello-world/blob/master/03-AddNewProject.png?raw=true)
