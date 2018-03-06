@@ -22,7 +22,7 @@ Begin by creating a "Hello World" project solution. Follow these steps:
 
 ![Add New Project](https://github.com/j-prox/hello-world/blob/master/03-AddNewProject.png?raw=true)
 
-   Select the "HelloWorld" folder and click "Select Folder". In the _Add New Project*_ dialog, select "OK" button to create the project.
+   Select the "HelloWorld" folder and click **Select Folder**. In the _Add New Project*_ dialog, select **OK** button to create the project.
 
 ![Select Folder](https://github.com/j-prox/hello-world/blob/master/04-AddNewProject-SelectFolder.png?raw=true)
 
