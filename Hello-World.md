@@ -26,6 +26,8 @@ Begin by creating a "Hello World" project solution. Follow these steps:
 
 ![Select Folder](https://github.com/j-prox/hello-world/blob/master/04-AddNewProject-SelectFolder.png?raw=true)
 
+   The C# Console Application template automatically creates a class `Program` with a single method `Main`. `Main` is automatically executed by the runtime when it launches the application.
+
 ![ConsoleApp](https://github.com/j-prox/hello-world/blob/master/05-HelloWorld-ConsoleApp.png?raw=true)
 
     
