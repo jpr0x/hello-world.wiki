@@ -22,7 +22,7 @@ Begin by creating a "Hello World" project solution. Follow these steps:
 
 ![Add New Project](https://github.com/j-prox/hello-world/blob/master/03-AddNewProject.png?raw=true)
 
-   Select the "HelloWorld" folder and click **Select Folder**. In the _Add New Project*_ dialog, select **OK** button to create the project.
+   Select the **HelloWorld** folder and click **Select Folder**. In the _Add New Project*_ dialog, select **OK** button to create the project.
 
 ![Select Folder](https://github.com/j-prox/hello-world/blob/master/04-AddNewProject-SelectFolder.png?raw=true)
 
@@ -30,4 +30,7 @@ Begin by creating a "Hello World" project solution. Follow these steps:
 
 ![ConsoleApp](https://github.com/j-prox/hello-world/blob/master/05-HelloWorld-ConsoleApp.png?raw=true)
 
+4. Add References to `HelloWorld` Console Application. Right-click `HelloWorld` project, select **Add > Reference**. In the _Reference Manager*_ dialog, select **Projects** node, check the `HelloWorld.Generated` and `HelloWorld.Model` projects. Select **OK** button.
+
+![AddReference](https://github.com/j-prox/hello-world/blob/master/06-AddReference.png?raw=true)
     
