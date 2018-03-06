@@ -10,7 +10,7 @@ Begin by creating a "Hello World" project solution. Follow these steps:
 
 1. Launch Visual Studio 2017. Select **File > New > Project** from the menu bar. In the _New Project*_ dialog, select the **Visual C#** node. Then select the **Blueprint41** project template. In the **Name** text box, type "HelloWorld". Select the **OK** button.
 
-![New Project](https://github.com/j-prox/hello-world/blob/master/01-NewProject.png?raw=true)
+![New Project](https://raw.githubusercontent.com/j-prox/hello-world/master/01-NewProjectSolution.png)
 
 2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `HelloWorld.Model` and `HelloWorld.Generated` and it already has a Blueprint41 NuGet package reference. 
 
@@ -18,6 +18,6 @@ Begin by creating a "Hello World" project solution. Follow these steps:
 
    The `HelloWorld.Model` project contains a class `MyDatastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `HelloWorld.Generated` project contains folders (Entities, Nodes, Relationships) and files (Generate.tt and System.CodeDom.dll).
 
-3. Add new project "Hello World" console application. Select **File > Add > New Project** from the menu bar. In the _New Project*_ dialog, select the **Visual C#** node. Then select the **Console App (.NET Framework)** project template. In the **Name** text box, type "HelloWorld". Select the **OK** button.
+3. Add new project "Hello World" console application. Select **File > Add > New Project** from the menu bar. In the _New Project*_ dialog, select the **Visual C#** node. Then select the **Console App (.NET Framework)** project template. In the **Name** text box, type "HelloWorld". Select the **Browse** button and select the "HelloWorld" folder.
 
-![Add New Project](https://github.com/j-prox/hello-world/blob/master/03-AddNewProject.png?raw=true)
+![Add New Project](https://github.com/j-prox/hello-world/blob/master/02-SolutionFiles.png?raw=true)
