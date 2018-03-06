@@ -12,7 +12,7 @@ Begin by creating a "Hello World" project solution. Follow these steps:
 
 ![New Project](https://raw.githubusercontent.com/j-prox/hello-world/master/01-NewProjectSolution.png)
 
-2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `HelloWorld.Model` and `HelloWorld.Generated` and it already has a Blueprint41 NuGet package reference. 
+2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `HelloWorld.Model` and `HelloWorld.Generated` and it has already the Blueprint41 NuGet package reference. 
 
 ![Blueprint41 Solution](https://github.com/j-prox/hello-world/blob/master/02-SolutionFiles.png?raw=true)
 
