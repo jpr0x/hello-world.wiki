@@ -1,6 +1,7 @@
 * [Home](https://github.com/j-prox/hello-world/wiki)
 * [Getting Started](https://github.com/j-prox/hello-world/wiki/Getting-Started)
-  * [Hello World](https://github.com/j-prox/hello-world/wiki/Hello-World)
+  * [HelloWorld](https://github.com/j-prox/hello-world/wiki/Hello-World)
+  * [Create Entity](#)
 * [Concepts](#)
 * [Models](#)
 * [Code Generation](#)
