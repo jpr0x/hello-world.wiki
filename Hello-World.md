@@ -39,4 +39,6 @@ Select **Tools > NuGet Package Manager > Package Manager Console** from the menu
  Console**, type `Install-Package Blueprint41` and wait until the Blueprint41 package successfully installs.
 
 ![AddReference](https://github.com/j-prox/hello-world/blob/master/07-HelloWorld-References.png?raw=true)
+
+### **Next :** [Create HelloWorld Entity](#)
     
