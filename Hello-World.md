@@ -40,6 +40,6 @@ Select **Tools > NuGet Package Manager > Package Manager Console** from the menu
 
 ![AddReference](https://github.com/j-prox/hello-world/blob/master/07-HelloWorld-References.png?raw=true)
 
-You've created the `HelloWorld` console application using the Blueprint41 project template and you've successfully added the project references and the Blueprint41 package on the console application. The next topic we'll discuss the step-by-step guide on [how to create entities and perform code generations](#).
+You've created the `HelloWorld` console application using the Blueprint41 project template and you've successfully added the project references and the Blueprint41 package on it. The next topic we'll discuss the step-by-step guide on [how to create entities and perform code generations](#).
 
 ### **Next :** [Create HelloWorld Entity](#)    
