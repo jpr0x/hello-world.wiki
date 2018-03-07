@@ -9,6 +9,6 @@ It also supports the generation of type-safe data objects, so you know at compil
 ### Getting the Library
 Blueprint41 ships as a NuGet package.	
 	
-To install it, run `Install-Package Blueprint41 -Version 1.*` (you can supply a specific version number also if you do not want to automatically use the latest version) in the NuGet Package Manager Console.
+To install it, run `Install-Package Blueprint41` (you can supply a specific version number also if you do not want to automatically use the latest version) in the NuGet Package Manager Console.
 
 [Get started](https://github.com/j-prox/hello-world/wiki/Getting-Started) with Blueprint41.
