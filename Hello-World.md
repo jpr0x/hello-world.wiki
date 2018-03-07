@@ -33,4 +33,10 @@ Begin by creating a "Hello World" project solution. Follow these steps:
 4. Add References to `HelloWorld` Console Application. Right-click `HelloWorld` project, select **Add > Reference**. In the _Reference Manager*_ dialog, select **Projects** node, check the `HelloWorld.Generated` and `HelloWorld.Model` projects. Select **OK** button.
 
 ![AddReference](https://github.com/j-prox/hello-world/blob/master/06-AddReference.png?raw=true)
+
+  Add Blueprint41 Nuget package reference to `HelloWorld` Console Application.
+Select **Tools > NuGet Package Manager > Package Manager Console** from the menu bar. In the **NuGet Package Manager 
+ Console**, type `Install-Package Blueprint41` and wait until the Blueprint41 package successfully installs.
+
+![AddReference](https://github.com/j-prox/hello-world/blob/master/07-HelloWorld-References.png?raw=true)
     
