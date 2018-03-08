@@ -19,3 +19,5 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
                .SetKey("Uid", true);
 
 ![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/09-GreetingEntity-Definition.png)
+
+## Code Generation
