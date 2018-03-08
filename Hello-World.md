@@ -42,4 +42,4 @@ Select **Tools > NuGet Package Manager > Package Manager Console** from the menu
 
 You've created the `HelloWorld` console application using the Blueprint41 project template and you've successfully added the project references and the Blueprint41 package on it. On the next topics, we'll discuss the step-by-step guide on [how to create entities](https://github.com/j-prox/hello-world/wiki/Creating-Entity) and [generating type-safe models](https://github.com/j-prox/hello-world/wiki/Generating-Type-Safe-Model).
 
-### **Next :** [Creating a Greeting entity](https://github.com/j-prox/hello-world/wiki/Creating-Entity)    
+### **Next :** [Creating an entity](https://github.com/j-prox/hello-world/wiki/Creating-Entity)    
