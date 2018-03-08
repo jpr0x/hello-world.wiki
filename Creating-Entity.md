@@ -20,3 +20,4 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 
 ![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/09-GreetingEntity-Definition.png)
 
+### **Next :** [Generating Type-Safe Model](https://github.com/j-prox/hello-world/wiki/Generating-Type-Safe-Model)
