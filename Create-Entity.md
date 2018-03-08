@@ -10,7 +10,7 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 
 ![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/08-GreetingEntity-Property.png)
 
-2. Define the `Greeting` entity. In the `Initial` method, add new properties `GreetMessage`, `PersonName` and `Uid` of type `string` and set `Uid` as key.
+2. Defining the `Greeting` entity. In the `Initial` method, add new properties `GreetMessage`, `PersonName` and `Uid` of type `string` and set `Uid` as key.
 
       Greeting = Entities.New("Greeting")
              .AddProperty("GreetMessage", typeof(string), false)
@@ -21,3 +21,9 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 ![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/09-GreetingEntity-Definition.png)
 
 ## Code Generation
+
+On code generation, codes will be generated based on your `DataStoreModel` (e.g `MyDataStore`) from `HelloWorld.Model` project.
+
+3. On the `HelloWorld.Model`, right-click the file `Generate.tt` and select **Run Custom Tool**. After generating the codes, expand the folders on the `HelloWorld.Generated` project to see the generated files.
+
+![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/09-GreetingEntity-Definition.png)
