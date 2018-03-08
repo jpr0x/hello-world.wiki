@@ -18,4 +18,4 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
              .AddProperty("Uid", typeof(string), false, IndexType.Unique)
                .SetKey("Uid", true);
 
-![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/08-GreetingEntity-Property.png)
+![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/09-GreetingEntity-Definition.png)
