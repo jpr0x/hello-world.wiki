@@ -8,10 +8,14 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 
       public Entity Greeting { get; private set; }
 
-2. Define the `Greeting` entity. In the `Initial` method,  Add new properties `GreetMessage`, `PersonName` and `Uid` of type `string` and set `Uid` as key.
+![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/08-GreetingEntity-Property.png)
+
+2. Define the `Greeting` entity. In the `Initial` method, add new properties `GreetMessage`, `PersonName` and `Uid` of type `string` and set `Uid` as key.
 
       Greeting = Entities.New("Greeting")
              .AddProperty("GreetMessage", typeof(string), false)
              .AddProperty("PersonName", typeof(string), false)
              .AddProperty("Uid", typeof(string), false, IndexType.Unique)
                .SetKey("Uid", true);
+
+![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/08-GreetingEntity-Property.png)
