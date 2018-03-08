@@ -1,6 +1,6 @@
 ## Generating a type-safe model
 
-On code generation, codes will be generated based on your `DataStoreModel` (e.g `MyDataStore`) from `HelloWorld.Model` project.
+When generating type-safe models, codes will be generated based on your `DataStoreModel` (e.g `MyDataStore`) from `HelloWorld.Model` project.
 
 1. On the `HelloWorld.Model`, right-click the file `Generate.tt` and select **Run Custom Tool**. 
 
