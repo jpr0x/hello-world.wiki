@@ -1,4 +1,4 @@
-## Creating an entity
+## Creating a Greeting entity
 
 In this topic, you'll create an entity and generate codes using Visual Studio custom tool.
 
