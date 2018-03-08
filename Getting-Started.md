@@ -5,4 +5,4 @@ You can get started using Blueprint41 by following these step-by-step tutorials.
 
 * [Creating a C# Hello World Console Application with Blueprint41](https://github.com/j-prox/hello-world/wiki/Hello-World)
   * [Creating an Entity](https://github.com/j-prox/hello-world/wiki/Create-Entity)
-* [Generating type-safe model by running T4 custom tool](#)
+* [Generating type-safe model by running T4 custom tool](https://github.com/j-prox/hello-world/wiki/Generating-Type-Safe-Model)
