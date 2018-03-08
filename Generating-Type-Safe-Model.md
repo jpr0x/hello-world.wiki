@@ -1,4 +1,4 @@
-## Generating Type-Safe Model
+## Generating a type-safe model
 
 On code generation, codes will be generated based on your `DataStoreModel` (e.g `MyDataStore`) from `HelloWorld.Model` project.
 
