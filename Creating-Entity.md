@@ -28,4 +28,6 @@ _**Important:** When creating an entity that has not inherit from other entity o
 
 _**Note:** Neo4j has a reserved property `Id` so don't add `Id` as property so that it won't experience unexpected behaviors._
 
+You've successfully created and defined the `Greeting` entity. Next topic will guide us on how to [generate type-safe models](https://github.com/j-prox/hello-world/wiki/Generating-Type-Safe-Model) based on the entity that we have created on `DataStore` class.
+
 ### **Next :** [Generating Type-Safe Model](https://github.com/j-prox/hello-world/wiki/Generating-Type-Safe-Model)
