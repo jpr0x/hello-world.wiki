@@ -20,8 +20,6 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 
 ![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/09-GreetingEntity-Definition.png)
 
-### **Next :** [Generating Type-Safe Model](https://github.com/j-prox/hello-world/wiki/Generating-Type-Safe-Model)
-
 The `Entities.New(string)` method will create the new entity `Greeting`. It accepts the parameter as type string for its entity name.
 
 The `AddProperty(string, type, boolean)` method accepts parameters for the property name, property type, and boolean for allowing null values or not.
@@ -29,3 +27,5 @@ The `AddProperty(string, type, boolean)` method accepts parameters for the prope
 _**Important:** When creating an entity that has not inherit from other entity or if it has base entity but has not set any property as its key, make sure that you have a property that is set as the key. You must specify in the `AddProperty` method its `IndexType` as `Unique` and perform the `SetKey` method and pass the property name as the first argument and set the second argument as a boolean value to allow auto-generated key or not._
 
 _**Note:** Neo4j has a reserved property `Id` so don't add `Id` as property so that it won't experience unexpected behaviors._
+
+### **Next :** [Generating Type-Safe Model](https://github.com/j-prox/hello-world/wiki/Generating-Type-Safe-Model)
