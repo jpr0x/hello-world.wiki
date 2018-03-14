@@ -4,7 +4,7 @@ In this topic, you'll create and define an entity.
 
 Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 
-1. On the `HelloWorld.Model` project, select the file `MyDatastore.cs`. Declare a property for the `Greeting` entity.
+1. On the `HelloWorld.Model` project, select the file `Datastore.cs`. Declare a property for the `Greeting` entity.
 
     public Entity Greeting { get; private set; }
 
