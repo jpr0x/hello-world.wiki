@@ -26,7 +26,7 @@ Begin by creating a "Hello World" project solution. Follow these steps:
 
 ![Select Folder](https://github.com/j-prox/hello-world/blob/master/04-AddNewProject-SelectFolder.png?raw=true)
 
-   The C# Console Application template automatically creates a class `Program` with a single method `Main`. `Main` is automatically executed by the runtime when it launches the application.
+   Set the "HelloWorld" console application as startup project, right-click the "HelloWorld" project and click **Set as StartUp Project**. The C# Console Application template automatically creates a class `Program` with a single method `Main`. `Main` is automatically executed by the runtime when it launches the application.
 
 ![ConsoleApp](https://github.com/j-prox/hello-world/blob/master/05-HelloWorld-ConsoleApp.png?raw=true)
 
@@ -34,12 +34,12 @@ Begin by creating a "Hello World" project solution. Follow these steps:
 
 ![AddReference](https://github.com/j-prox/hello-world/blob/master/06-AddReference.png?raw=true)
 
-  Add Blueprint41 Nuget package reference to `HelloWorld` Console Application.
+  Add Blueprint41 Nuget package reference to "HelloWorld" Console Application.
 Select **Tools > NuGet Package Manager > Package Manager Console** from the menu bar. In the **NuGet Package Manager 
  Console**, type `Install-Package Blueprint41` and wait until the Blueprint41 package successfully installs.
 
 ![AddReference](https://github.com/j-prox/hello-world/blob/master/07-HelloWorld-References.png?raw=true)
 
-You've created the `HelloWorld` console application using the Blueprint41 project template and you've successfully added the project references and the Blueprint41 package on it. On the next topics, we'll discuss the step-by-step guide on [how to create entities](https://github.com/j-prox/hello-world/wiki/Creating-Entity) and [generating type-safe models](https://github.com/j-prox/hello-world/wiki/Generating-Type-Safe-Model).
+You've created the "HelloWorld" console application using the Blueprint41 project template and you've successfully added the project references and the Blueprint41 package on it. On the next topics, we'll discuss the step-by-step guide on [how to create entities](https://github.com/j-prox/hello-world/wiki/Creating-Entity) and [generating type-safe models](https://github.com/j-prox/hello-world/wiki/Generating-Type-Safe-Model).
 
 ### **Next :** [Creating an entity](https://github.com/j-prox/hello-world/wiki/Creating-Entity)    
