@@ -2,6 +2,7 @@
 This topic contains a step-by-step introduction to building a simple C# .NET console application with Blueprint41. 
 
 ## Prerequisites
+* Install [Neo4j](https://neo4j.com) server on your machine.
 * Get Blueprint41 on [NuGet](https://www.nuget.org/packages/Blueprint41/).
 * Install the [Blueprint41 extension](#) for Visual Studio project template.
 
