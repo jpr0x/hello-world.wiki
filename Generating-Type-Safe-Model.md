@@ -6,8 +6,8 @@ _**Note:** It is necessary to always rebuild the `HelloWorld.Generated` project 
 
 1. On the `HelloWorld.Model`, right-click the file `Generate.tt` and select **Run Custom Tool**. 
 
-![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/10-RunCustomTool.png)
+![Run Custom Tool](https://raw.githubusercontent.com/j-prox/hello-world/master/11-RunCustomTool.png)
 
 2. After running the custom tool, on the `HelloWorld.Generated` project, expand the folders to see the generated files.
 
-![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/11-GeneratedFiles.png)
+![Generated Files](https://raw.githubusercontent.com/j-prox/hello-world/master/12-GeneratedFiles.png)
