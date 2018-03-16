@@ -14,7 +14,7 @@ Begin by creating a "Hello World" project solution. Follow these steps:
 
 2. Visual Studio uses the Blueprint41 template to create your solution. The Blueprint41 template contains projects, the `HelloWorld.Model` and `HelloWorld.Generated` and it has already the Blueprint41 NuGet package reference. 
 
-![Blueprint41 Solution](https://github.com/j-prox/hello-world/blob/master/02-SolutionFiles.png?raw=true)
+![Blueprint41 Solution](https://github.com/j-prox/hello-world/blob/master/02-Solution-Files.png?raw=true)
 
    The `HelloWorld.Model` project contains a class `Datastore` which inherits from `Blueprint41`'s `DatastoreModel` and the `HelloWorld.Generated` project contains folders (Entities, Nodes, Relationships) and files (Generate.tt and System.CodeDom.dll).
 
