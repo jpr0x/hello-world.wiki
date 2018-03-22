@@ -10,6 +10,8 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 
 ![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/08-GreetingEntity-Property.png)
 
+**Note:** Removed the line of codes that will throw NotImplementedException();
+
 2. Defining the `Greeting` entity. In the `Initial` method, add new properties `GreetMessage`, `PersonName` and `Uid` of type `string` and set `Uid` as key.
 
     Greeting = Entities.New("Greeting")
