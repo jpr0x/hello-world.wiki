@@ -10,17 +10,21 @@ Start by creating the `Greeting` entity in the `HelloWorld.Model` project.
 
 ![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/08-GreetingEntity-Property.png)
 
-**Note:** Removed the line of codes that will throw NotImplementedException();
+**Note:** Removed the line of codes that will throw `NotImplementedException`.
 
-2. Defining the `Greeting` entity. In the `Initial` method, add new properties `GreetMessage`, `PersonName` and `Uid` of type `string` and set `Uid` as key.
+2. Creating `FunctionalId` for the `Greeting` entity. Functional Id's can be generated via a procedure on Neo4j (version 3+). The database is used to persist the Functional Id state. For more details, see [Functional ID](https://github.com/xirqlz/functionalid/blob/master/README.md).
 
-    Greeting = Entities.New("Greeting")
+![Functional ID](https://raw.githubusercontent.com/j-prox/hello-world/master/09-Functional-ID.png)
+
+3. Defining the `Greeting` entity. In the `Initial` method, add new properties `GreetMessage`, `PersonName` and `Uid` of type `string` and set `Uid` as key. Use the `FunctionalIds.Default` for the `Greeting` entity.
+
+    Greeting = Entities.New("Greeting", FunctionalIds.Default)
     .AddProperty("GreetMessage", typeof(string), false)
     .AddProperty("PersonName", typeof(string), false)
     .AddProperty("Uid", typeof(string), false, IndexType.Unique)
     .SetKey("Uid", true);
 
-![Declare Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/09-GreetingEntity-Definition.png)
+![Define Entity](https://raw.githubusercontent.com/j-prox/hello-world/master/10-GreetingEntity-Definition.png)
 
 The `Entities.New(string)` method will create the new entity `Greeting`. It accepts the parameter as type string for its entity name.
 
