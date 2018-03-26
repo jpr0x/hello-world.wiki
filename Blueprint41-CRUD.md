@@ -21,4 +21,4 @@ The following steps will guide you on how to create a new instance of the `Greet
 
 ![GreetingInstance](https://raw.githubusercontent.com/j-prox/hello-world/master/16-GreetingInstance.png)
 
-_**Important:** Always remember to commit the transaction to persist the objects created._
+_**Important:** Always commit the transaction to persist the objects created._
