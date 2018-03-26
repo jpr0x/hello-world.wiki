@@ -11,3 +11,6 @@ _**Note:** It is necessary to always rebuild the `HelloWorld.Generated` project 
 2. After running the custom tool, on the `HelloWorld.Generated` project, expand the folders to see the generated files.
 
 ![Generated Files](https://raw.githubusercontent.com/j-prox/hello-world/master/12-GeneratedFiles.png)
+
+You've successfully generated the type-safe models for blueprint41 entities.
+You haven't created a new instance of blueprint41 entity, next step will guide you on how to create a new instance of blueprint41 entity, persisting and querying it.
