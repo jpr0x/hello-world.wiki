@@ -13,4 +13,6 @@ _**Note:** It is necessary to always rebuild the `HelloWorld.Generated` project 
 ![Generated Files](https://raw.githubusercontent.com/j-prox/hello-world/master/12-GeneratedFiles.png)
 
 You've successfully generated the type-safe models for blueprint41 entities.
-You haven't created a new instance of blueprint41 entity, next step will guide you on how to create a new instance of blueprint41 entity, persisting, updating, deleting and querying it.
+You haven't created a new instance of blueprint41 entity, next step will guide you on how to [create a new instance of blueprint41 entity, persisting, updating, deleting and querying it](https://github.com/j-prox/hello-world/wiki/Creating-Entity).
+
+### **Next :** [Blueprint41 CRUD](https://github.com/j-prox/hello-world/wiki/Creating-Entity)
