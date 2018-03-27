@@ -23,7 +23,11 @@ The following steps will guide you on how to create a new instance of the `Greet
 
 _**Important:** Always commit the transaction to persist the objects created._
 
+2.  Run the **"HelloWorld"** application. Select **Debug > Start Debugging** or you can press **F5**.
+
 You have successfully created 2 records of the `Greeting` entity.
+
+Note: After creating the 2 records, in the `Main` method, comment the line where the method `CreateGreetings` is called so that it won't create new records.
 
 ### Reading all `Greeting` records
 
