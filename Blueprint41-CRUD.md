@@ -27,7 +27,7 @@ _**Important:** Always commit the transaction to persist the objects created._
 
 You have successfully created 2 records of the `Greeting` entity.
 
-Note: After creating the 2 records, in the `Main` method, comment the line where the method `CreateGreetings` is called so that it won't create new records.
+**Note:** _After creating the records, in the `Main` method, comment the line where the method `CreateGreetings` is called so that it won't create new records._
 
 ### Reading all `Greeting` records
 
@@ -37,6 +37,28 @@ method to get all `Greeting` records.
 
 ![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings.png)
 
-2.  Run the **"HelloWorld"** application. Select **Debug > Start Debugging** or you can press **F5**.
+**Note:** _After updating the record, in the `Main` method, comment the line where the method `UpdateGreetings` is called._
+
+2. Press **F5** to run the **"HelloWorld"** application.
 
 ![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/18-DisplayToConsole.png)
+
+### Updating a `Greeting` record
+
+1. To update the first `Greeting` record, create the static method `UpdateGreeting`. In the method, create a transaction and get the first `Greeting` record by calling the `Greeting.GetAll().First()` method. Update the property `greeting.GreetMessage`. In the `Main` method, call the `UpdateGreetings` method after the `CreateGreetings` method before the `ReadAllGreetingsMethod` method.
+
+![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/19-UpdateGreeting.png)
+
+2. Press **F5** to run the **"HelloWorld"** application.
+
+![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/20-DisplayToConsole-Update.png)
+
+### Deleting a `Greeting` record
+
+1. To delete the last `Greeting` record, create the static method `DeleteGreeting`. In the method, create a transaction and get the last `Greeting` record by calling the `Greeting.GetAll().Last()` method. After getting the last record, use the method 'greeting.Delete()` to delete this record. In the `Main` method, call the `DeleteGreeting` method after the `UpdateGreetings` method before the `ReadAllGreetingsMethod` method. 
+
+![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/21-DeleteGreeting.png)
+
+2. Press **F5** to run the **"HelloWorld"** application.
+
+![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/22-DisplayToConsole-Delete.png)
