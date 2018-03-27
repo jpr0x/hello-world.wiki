@@ -17,7 +17,7 @@ The following steps will guide you on how to create a new instance of the `Greet
 
 ### Creating `Greeting` record
 
-1. Create the static method `CreateGreetings`. In the method, create a transaction and instantiate new objects for the `Greeting` entity. Then call the `CreateGreetings` method in the `main` method.
+1. Create the static method `CreateGreetings`. In the method, create a transaction and instantiate new objects for the `Greeting` entity. Then call the `CreateGreetings` method in the `Main` method.
 
 ![GreetingInstance](https://raw.githubusercontent.com/j-prox/hello-world/master/16-CreateGreetings.png)
 
@@ -25,6 +25,6 @@ _**Important:** Always commit the transaction to persist the objects created._
 
 ### Reading all `Greeting` records
 
-1. Create the static method `GetAllGreetings`. In the method, create a transaction and use the method `Greeting.GetAll()` method to get all the `Greeting`s record and display the `greeting.GreetMessage` and `greeting.PersonName`.
+1. Create the static method `GetAllGreetings`. In the method, create a transaction and use the method `Greeting.GetAll()` method to get all the `Greeting` records and display the `greeting.GreetMessage` and `greeting.PersonName`.
 
 ![GreetingInstance](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings.png)
