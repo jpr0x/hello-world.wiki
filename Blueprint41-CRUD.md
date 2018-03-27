@@ -3,6 +3,9 @@
 The following steps will guide you on how to create a new instance of the `Greeting` entity, read, update and delete it.
 
 ### Setup the database connection and the datastore model 
+
+Before your application can access the database using Blueprint41, we need to let it know where the database is, and what model of data that is stored in it.
+
 1. On the `HelloWorld` project, select the file `Program.cs`. Then include the following namespaces:
 
 ![using Namespaces](https://raw.githubusercontent.com/j-prox/hello-world/master/13-UsingNamespaces.png)
@@ -37,8 +40,6 @@ method to get all `Greeting` records.
 
 ![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings.png)
 
-**Note:** _After updating the record, in the `Main` method, comment the line where the method `UpdateGreetings` is called._
-
 2. Press **F5** to run the **"HelloWorld"** application.
 
 ![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/18-DisplayToConsole.png)
@@ -52,6 +53,8 @@ method to get all `Greeting` records.
 2. Press **F5** to run the **"HelloWorld"** application.
 
 ![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/20-DisplayToConsole-Update.png)
+
+**Note:** _After updating the record, in the `Main` method, comment the line where the method `UpdateGreetings` is called._
 
 ### Deleting a `Greeting` record
 
