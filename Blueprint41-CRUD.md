@@ -23,8 +23,12 @@ The following steps will guide you on how to create a new instance of the `Greet
 
 _**Important:** Always commit the transaction to persist the objects created._
 
+You have successfully created 2 records of the `Greeting` entity.
+
 ### Reading all `Greeting` records
 
-1. Create the static method `GetAllGreetings`. In the method, create a transaction and use the method `Greeting.GetAll()` method to get all the `Greeting` records and display the `greeting.GreetMessage` and `greeting.PersonName`.
+1. To display the `Greeting` records with its properties `GreetMessage` and `PersonName`, 
+create the static method `GetAllGreetings`. In the method, create a transaction and use the `Greeting.GetAll()`
+method to get all `Greeting` records. 
 
 ![GreetingInstance](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings.png)
