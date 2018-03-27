@@ -33,6 +33,6 @@ method to get all `Greeting` records.
 
 ![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings.png)
 
-2.  Run the **"HelloWorld"** console application. Select **Debug > Start Debugging** or you can press **F5**.
+2.  Run the **"HelloWorld"** application. Select **Debug > Start Debugging** or you can press **F5**.
 
 ![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/18-DisplayToConsole.png)
