@@ -58,7 +58,7 @@ method to get all `Greeting` records. In the `Main` method, call the `GetAllGree
 
 ### Deleting a `Greeting` record
 
-1. To delete the last `Greeting` record, create the static method `DeleteGreeting`. In the method, create a transaction and get the last `Greeting` record by calling the `Greeting.LoadByPersonName(string)` method and set personName parameter value to "Morpheus". After getting the last record, use the method `greeting.Delete()` to delete this record. In the `Main` method, call the `DeleteGreeting` method after the `UpdateGreetings` method and before the `ReadAllGreetingsMethod` method. 
+1. To delete the last `Greeting` record, create the static method `DeleteGreeting`. In the method, create a transaction and get the `Greeting` record by calling the `Greeting.LoadByPersonName(string)` method and set personName parameter value to "Morpheus". After getting the record, use the method `greeting.Delete()` to delete this record. In the `Main` method, call the `DeleteGreeting` method after the `UpdateGreetings` method and before the `ReadAllGreetingsMethod` method. 
 
 ![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/21-DeleteGreeting.png)
 
