@@ -36,7 +36,7 @@ You have successfully created 2 records of the `Greeting` entity.
 
 1. To display the `Greeting` records with its properties `GreetMessage` and `PersonName`, 
 create the static method `GetAllGreetings`. In the method, create a transaction and use the `Greeting.GetAll()`
-method to get all `Greeting` records. 
+method to get all `Greeting` records. In the `Main` method, call the `GetAllGreetings` method after the `CreateGreetings` method and perform the `Console.Read` method so that you can see the message in the console.
 
 ![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings.png)
 
