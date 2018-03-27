@@ -31,4 +31,8 @@ You have successfully created 2 records of the `Greeting` entity.
 create the static method `GetAllGreetings`. In the method, create a transaction and use the `Greeting.GetAll()`
 method to get all `Greeting` records. 
 
-![GreetingInstance](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings.png)
+![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings.png)
+
+2.  Run the "HelloWorld" console application. Select Debug > Start Debugging or you can press F5.
+
+![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/18-DisplayToConsole.png)
