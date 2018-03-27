@@ -2,8 +2,8 @@
 
 The following steps will guide you on how to create a new instance of the `Greeting` entity, read, update and delete it.
 
-### Setup database connection and datastore model 
-1. Start by including the following namespaces:
+### Setup the database connection and the datastore model 
+1. On the `HelloWorld` project, select the file `Program.cs`. Then include the following namespaces:
 
 ![using Namespaces](https://raw.githubusercontent.com/j-prox/hello-world/master/13-UsingNamespaces.png)
 
