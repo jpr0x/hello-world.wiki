@@ -46,7 +46,7 @@ method to get all `Greeting` records.
 
 ### Updating a `Greeting` record
 
-1. To update the first `Greeting` record, create the static method `UpdateGreeting`. In the method, create a transaction and get the first `Greeting` record by calling the `Greeting.GetAll().First()` method. Update the property `greeting.GreetMessage`. In the `Main` method, call the `UpdateGreetings` method after the `CreateGreetings` method and before the `ReadAllGreetingsMethod` method.
+1. To update a `Greeting` record, create the static method `UpdateGreeting`. In the method, create a transaction and get the `Greeting` record by calling the `Greeting.LoadByPersonName(string)` method and set personName parameter value to "Neo". Update the property `greeting.GreetMessage`. In the `Main` method, call the `UpdateGreetings` method after the `CreateGreetings` method and before the `ReadAllGreetingsMethod` method.
 
 ![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/19-UpdateGreeting.png)
 
@@ -58,7 +58,7 @@ method to get all `Greeting` records.
 
 ### Deleting a `Greeting` record
 
-1. To delete the last `Greeting` record, create the static method `DeleteGreeting`. In the method, create a transaction and get the last `Greeting` record by calling the `Greeting.GetAll().Last()` method. After getting the last record, use the method `greeting.Delete()` to delete this record. In the `Main` method, call the `DeleteGreeting` method after the `UpdateGreetings` method and before the `ReadAllGreetingsMethod` method. 
+1. To delete the last `Greeting` record, create the static method `DeleteGreeting`. In the method, create a transaction and get the last `Greeting` record by calling the `Greeting.LoadByPersonName(string)` method and set personName parameter value to "Morpheus". After getting the last record, use the method `greeting.Delete()` to delete this record. In the `Main` method, call the `DeleteGreeting` method after the `UpdateGreetings` method and before the `ReadAllGreetingsMethod` method. 
 
 ![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/21-DeleteGreeting.png)
 
