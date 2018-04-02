@@ -71,4 +71,4 @@ After you've successfully displayed all the `Greeting` records. Next steps will 
 
 You've successfully created, read, updated and deleted a `Greeting` record. Next topic will change the way on how we get the `Greeting` records by using `Blueprint41`s query.
 
-Next: [Blueprint41 Query](#)
+### **Next :** [Blueprint41 Query](#)
