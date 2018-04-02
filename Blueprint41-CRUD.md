@@ -69,6 +69,6 @@ After you've successfully displayed all the `Greeting` records. Next steps will 
 
 ![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/22-DisplayToConsole-Delete.png)
 
-You've successfully created, read, updated and deleted a `Greeting` record. Next topic, we will change the way on how we get the `Greeting` records by using `Blueprint41`s query.
+You've successfully created, read, updated and deleted a `Greeting` record. Next topic, we will change the way on how we get the `Greeting` records by using [`Blueprint41` query](#).
 
 ### **Next :** [Blueprint41 Query](#)
