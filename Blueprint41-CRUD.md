@@ -45,6 +45,8 @@ create the static method `GetAllGreetings`. Then in the method, create a transac
 
 ![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/18-DisplayToConsole.png)
 
+After you've successfully displayed all the `Greeting` records. Next steps will guide you on how to update your `Greeting` records.
+
 ### Updating a `Greeting` record
 
 1. To update a `Greeting` record, create the static method `UpdateGreeting`. In the method, create a transaction and get the `Greeting` record by calling the `Greeting.LoadByPersonName(string)` method and set personName parameter value to "Neo". Update the property `greeting.GreetMessage`. In the `Main` method, call the `UpdateGreetings` method after the `CreateGreetings` method and before the `ReadAllGreetingsMethod` method.
@@ -66,3 +68,5 @@ create the static method `GetAllGreetings`. Then in the method, create a transac
 2. Press **F5** to run the **"HelloWorld"** application.
 
 ![RunApplication](https://raw.githubusercontent.com/j-prox/hello-world/master/22-DisplayToConsole-Delete.png)
+
+You've successfully created, read, updated and deleted a `Greeting` record. 
