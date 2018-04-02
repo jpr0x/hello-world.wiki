@@ -1,6 +1,6 @@
 ## Blueprint41 CRUD
 
-The following steps will guide you on how to create a new instance of the `Greeting` entity, read, update and delete it.
+The following steps will guide you on how to create, read, update and delete an instance of `Greeting` entity.
 
 ### Setup the database connection and the datastore model 
 
