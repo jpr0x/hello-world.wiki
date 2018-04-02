@@ -14,13 +14,13 @@ Before your application can access the database using Blueprint41, we need to le
 
 ![Setup DB Connection](https://raw.githubusercontent.com/j-prox/hello-world/master/14-SetupDBConnection.png)
 
-3. Create an instance of your datastore model `DataStore` and call the `Execute` method to perform a database upgrade if its exist or create the database if its not.
+3. Create an instance of your datastore model `DataStore` and call the `Execute` method to perform a database upgrade if it exists or creates the database if it's not.
 
 ![Datastore Upgrade](https://raw.githubusercontent.com/j-prox/hello-world/master/15-DataStoreModel-Upgrade.png)
 
 ### Creating `Greeting` record
 
-1. Create the static method `CreateGreetings`. In the method, create a transaction and instantiate new objects for the `Greeting` entity. Then call the `CreateGreetings` method in the `Main` method.
+1. Create the static method `CreateGreetings`. In the method, create a transaction and instantiate new objects for the `Greeting` entity; then, call the `CreateGreetings` method in the `Main` method.
 
 ![GreetingInstance](https://raw.githubusercontent.com/j-prox/hello-world/master/16-CreateGreetings.png)
 
@@ -35,8 +35,7 @@ You have successfully created 2 records of the `Greeting` entity.
 ### Reading all `Greeting` records
 
 1. To display the `Greeting` records with its properties `GreetMessage` and `PersonName`, 
-create the static method `GetAllGreetings`. In the method, create a transaction and use the `Greeting.GetAll()`
-method to get all `Greeting` records. In the `Main` method, call the `GetAllGreetings` method after the `CreateGreetings` method and perform the `Console.Read` method so that you can see the message in the console.
+create the static method `GetAllGreetings`. Then in the method, create a transaction and use the `Greeting.GetAll()` method to get all `Greeting` records. In the `Main` method, call the `GetAllGreetings` method after the `CreateGreetings` method and perform the `Console.Read` method so that you can see the message in the console.
 
 ![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings.png)
 
