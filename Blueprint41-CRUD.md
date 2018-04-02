@@ -18,6 +18,8 @@ Before your application can access the database using Blueprint41, we need to le
 
 ![Datastore Upgrade](https://raw.githubusercontent.com/j-prox/hello-world/master/15-DataStoreModel-Upgrade.png)
 
+You've successfully set up your database and the database model. Next, we will create data for the `Greeting` entity.
+
 ### Creating `Greeting` record
 
 1. Create the static method `CreateGreetings`. In the method, create a transaction and instantiate new objects for the `Greeting` entity; then, call the `CreateGreetings` method in the `Main` method.
