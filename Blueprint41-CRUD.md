@@ -14,7 +14,7 @@ Before your application can access the database using Blueprint41, we need to le
 
 ![Setup DB Connection](https://raw.githubusercontent.com/j-prox/hello-world/master/14-SetupDBConnection.png)
 
-3. Create an instance of your datastore model `DataStore` and perform a database upgrade.
+3. Create an instance of your datastore model `DataStore` and call the `Execute` method to perform a database upgrade if its exist or create the database if its not.
 
 ![Datastore Upgrade](https://raw.githubusercontent.com/j-prox/hello-world/master/15-DataStoreModel-Upgrade.png)
 
