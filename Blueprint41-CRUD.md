@@ -24,7 +24,7 @@ You've successfully set up your database and the database model. Next, we will c
 
 1. Create the static method `CreateGreetings`. In the method, create a transaction and instantiate new objects for the `Greeting` entity; then, call the `CreateGreetings` method in the `Main` method.
 
-![GreetingInstance](https://raw.githubusercontent.com/j-prox/hello-world/master/16-CreateGreetings.png)
+![GreetingInstance](https://raw.githubusercontent.com/j-prox/hello-world/master/16-CreateGreetings-Method.png)
 
 _**Important:** Always commit the transaction to persist the objects created._
 
@@ -39,7 +39,7 @@ You have successfully created 2 records of the `Greeting` entity.
 1. To display the `Greeting` records with its properties `GreetMessage` and `PersonName`, 
 create the static method `GetAllGreetings`. Then in the method, create a transaction and use the `Greeting.GetAll()` method to get all `Greeting` records. In the `Main` method, call the `GetAllGreetings` method after the `CreateGreetings` method and perform the `Console.Read` method so that you can see the message in the console.
 
-![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings.png)
+![DisplayGreeting](https://raw.githubusercontent.com/j-prox/hello-world/master/17-ReadAllGreetings-Method.png)
 
 2. Press **F5** to run the **"HelloWorld"** application.
 
@@ -51,7 +51,7 @@ After you've successfully displayed all the `Greeting` records. Next steps will 
 
 1. To update a `Greeting` record, create the static method `UpdateGreeting`. In the method, create a transaction and get the `Greeting` record by calling the `Greeting.LoadByPersonName(string)` method and set personName parameter value to "Neo". Update the property `greeting.GreetMessage`. In the `Main` method, call the `UpdateGreetings` method after the `CreateGreetings` method and before the `ReadAllGreetingsMethod` method.
 
-![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/19-UpdateGreeting.png)
+![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/19-UpdateGreeting-Method.png)
 
 2. Press **F5** to run the **"HelloWorld"** application.
 
@@ -63,7 +63,7 @@ After you've successfully displayed all the `Greeting` records. Next steps will 
 
 1. To delete the last `Greeting` record, create the static method `DeleteGreeting`. In the method, create a transaction and get the `Greeting` record by calling the `Greeting.LoadByPersonName(string)` method and set personName parameter value to "Morpheus". After getting the record, use the method `greeting.Delete()` to delete this record. In the `Main` method, call the `DeleteGreeting` method after the `UpdateGreetings` method and before the `ReadAllGreetingsMethod` method. 
 
-![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/21-DeleteGreeting.png)
+![UpdateRecord](https://raw.githubusercontent.com/j-prox/hello-world/master/21-DeleteGreeting-Method.png)
 
 2. Press **F5** to run the **"HelloWorld"** application.
 
