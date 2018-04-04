@@ -2,7 +2,7 @@
 
 Blueprint41 Query is based on cypher query language. See [Cypher Query Language](https://neo4j.com/developer/cypher-query-language).
 
-Using the database model, we generate classes that you can use to construct cypher queries in a fully type-safe manner. Unlike the magic string equivalent of these queries, their type safe cousins give you full intellisense support. The good thing is that manually written one-off code will generate a compile time error as soon as the database model was refactored in an incompatible manner. This means that generated code and manually added tweaks can be guaranteed to be compatible. 
+Using the database model, we generate classes that you can use to construct cypher queries in a fully type-safe manner. Unlike the magic string equivalent of these queries, their type safe cousins give you full intellisense support. The good thing is that manually written one-off code will generate a compile time error as soon as the database model was refactored in an incompatible manner. This means that generated code and manually added tweaks can be guaranteed to be compatible.
 
 ### Create Compiled Query 
 
@@ -10,3 +10,26 @@ Using the database model, we generate classes that you can use to construct cyph
 
 ![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/01-Query.png)
 
+As you noticed, in the `Where` statement, a new parameter `PersonName` is declared. Next, you will set the value for the parameter `PersonName`.
+
+2. To set the value of the parameter `PersonName`, first, you must get its `QueryExecutionContext`. To get the `QueryExecutionContext`, perform the method `compiledQuery.GetExecutionContext()` and set its return value to the variable `context`. Set the value for the parameter `PersonName` by calling the method `context.SetParameter("PersonName", personName)`.
+
+![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/02-Query.png)
+
+3. Execute the compiled query by calling the method `context.Execute()` and set its return value to the variable `resultSet`.
+
+![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/03-Query.png)
+
+4. The `Execute` method will return a value with the type of `List<dynamic>`. To get each item in the `resultSet` and display it in the console, perform `foreach` in the `resultSet` and call the `Console.WriteLine` method.
+
+![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/04-Query.png)
+
+You've successfully created the method `DisplayGreetingsByPersonName(string)` that queries the `Greeting` records by the parameter `personName`.
+
+5. On the `Main` method, before the `Console.Read()`, call the `DisplayGreetingsByPersonName(string)` method with `personName` parameter value **"Neo"**.
+
+![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/04-Query-Neo.png)
+
+6. Press **F5** to run the **"HelloWorld"** application.
+
+![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/05-Query-Neo-Result.png)
