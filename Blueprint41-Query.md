@@ -33,3 +33,11 @@ You've successfully created the method `DisplayGreetingsByPersonName(string)` th
 6. Press **F5** to run the **"HelloWorld"** application.
 
 ![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/05-Query-Neo-Result.png)
+
+7. Change the `personName` parameter value to **"Morpheus"** on calling `DisplayGreetingsByPersonName(string)` method.
+
+![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/06-Query-Morpheus.png)
+
+8. Press **F5** to run the **"HelloWorld"** application.
+
+![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/07-Query-Morpheus-Result.png)
