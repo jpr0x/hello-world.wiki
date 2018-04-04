@@ -46,5 +46,20 @@ _**Note:** Comment the methods: CreateGreeting, UpdateGreeting, DeleteGreeting a
 
 ### Compiled Query with Replace
 
-1. On the `DisplayGreetingsByPersonName(string)` method, change the implementation of the compiled query. In the `Return` statement, removed the return value for the property `g.PersonName` and remain the property `g.GreetMessage`.
+1. On the `DisplayGreetingsByPersonName(string)` method, change the implementation of the compiled query. In the `Return` statement, remove the return value for the property `g.PersonName` and remain the property `g.GreetMessage`.
 
+![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/01-Replace.png)
+
+2. On returning the `g.GreetMessage` property in the `Return` statement, perform the `Replace(search, replacement)` method before calling the `As("GreetMessage")` method.
+
+![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/02-Replace.png)
+
+3. When displaying the `result.GreetMessage` on the console, just pass the `result.GreetMessage` property as a parameter value in the `Console.WriteLine` method since the `PersonName` is already concatenated to the `GreetMessage` property via `Replace` method.
+
+![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/03-Replace.png)
+
+4. Press **F5** to run the **"HelloWorld"** application.
+
+![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/05-Query-Neo-Result.png)
+
+You've successfully created the `Blueprint41` query and used to get a `Greeting` record.
