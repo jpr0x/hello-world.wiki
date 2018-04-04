@@ -26,7 +26,9 @@ As you noticed, in the `Where` statement, a new parameter `PersonName` is declar
 
 You've successfully created the method `DisplayGreetingsByPersonName(string)` that queries the `Greeting` records by the parameter `personName`.
 
-5. On the `Main` method, before the `Console.Read()`, call the `DisplayGreetingsByPersonName(string)` method with `personName` parameter value **"Neo"**.
+5. On the `Main` method, before the `Console.Read()`, call the `DisplayGreetingsByPersonName(string)` method with `personName` parameter value **"Neo"**. 
+
+_**Note:** Comment the methods: CreateGreeting, UpdateGreeting, DeleteGreeting and ReadAllGreetings._
 
 ![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/04-Query-Neo.png)
 
