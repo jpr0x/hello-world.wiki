@@ -6,11 +6,11 @@ Using the database model, we generate classes that you can use to construct cyph
 
 ### Create Compiled Query 
 
-1. On the `HelloWorld` project, select the file `Program.cs`, then create the static method `DisplayGreetingsByPersonName(string)`. In the method, create a transaction and create the compiled query to get the greetings by `PersonName` and pass the returned value to a variable `compiledQuery`. See image below.
+1. On the `HelloWorld` project, select the file `Program.cs`, then create the static method `DisplayGreetingsByPersonName(string)`. In the method, create a transaction and create the compiled query to get the `Greeting` records by `PersonName` and pass the returned value to a variable `compiledQuery`. See image below.
 
 ![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/01-Query.png)
 
-As you noticed, in the `Where` statement, a new parameter `PersonName` is declared. Next, you will set the value for the parameter `PersonName`.
+As you noticed, in the `Where` statement, a new `Parameter` `PersonName` is declared with type `string`. Next, you will set the value for the parameter `PersonName`.
 
 2. To set the value of the parameter `PersonName`, first, you must get its `QueryExecutionContext`. To get the `QueryExecutionContext`, perform the method `compiledQuery.GetExecutionContext()` and set its return value to the variable `context`. Set the value for the parameter `PersonName` by calling the method `context.SetParameter("PersonName", personName)`.
 
