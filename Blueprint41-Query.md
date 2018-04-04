@@ -43,3 +43,8 @@ _**Note:** Comment the methods: CreateGreeting, UpdateGreeting, DeleteGreeting a
 8. Press **F5** to run the **"HelloWorld"** application.
 
 ![Blueprint41 Query](https://raw.githubusercontent.com/j-prox/hello-world/master/07-Query-Morpheus-Result.png)
+
+### Compiled Query with Replace
+
+1. On the `DisplayGreetingsByPersonName(string)` method, change the implementation of the compiled query. In the `Return` statement, removed the return value for the property `g.PersonName` and remain the property `g.GreetMessage`.
+
