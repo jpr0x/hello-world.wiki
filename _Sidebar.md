@@ -11,7 +11,7 @@
       * [Update](https://github.com/j-prox/hello-world/wiki/Blueprint41-CRUD#updating-a-greeting-record)
       * [Delete](https://github.com/j-prox/hello-world/wiki/Blueprint41-CRUD#deleting-a-greeting-record)
   * [Blueprint41 Query](https://github.com/j-prox/hello-world/wiki/Blueprint41-Query)
-  * [Refactoring Model](#)
+  * [Refactoring Model](https://github.com/j-prox/hello-world/wiki/Refactoring-Model)
 
 
 
