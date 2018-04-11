@@ -22,14 +22,24 @@ To rename the property `PersonName` to `Name` and `GreetingMessage` to `Message`
 
    Since the database meta-model has changed by generating the type-safe models, the `Greeting` entity properties have now changed its name from `PersonName` to `Name` and `GreetMessage` to `Message`. Now, you need to update the codes that use the previous properties.
 
-4.  To fix the codes that still uses the previous properties and previous methods, click each item in the error list and you will go directly to the line of codes that needs to be fixed.
+4.  To fix the errors, click each item in the error list and you will go directly to the line of codes that needs to be fixed.
 
 ![Refactor-Compile Error](https://raw.githubusercontent.com/j-prox/hello-world/master/02-Refactor-DisplayGreetingsByPersonName-Error.png)
 
-To fix the query in the `DisplayGreetingsByPersonName` method, focus the cursor to the `PersonName` and press **Ctrl + Space** to display the available `Greeting` entity members and select `Name`.
+To fix the query in the `DisplayGreetingsByPersonName` method, focus the cursor to the `PersonName` and press **Ctrl + Space** to display the available members of the `Greeting` entity and select `Name`.
 
 ![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/03-Refactor-DisplayGreetingsByPersonName.png)
 
 For fixing the `GreetMessage` property, replace it with the `Message` property.
 
 ![Fix](https://github.com/j-prox/hello-world/blob/master/04-Refactor-DisplayGreetingsByPersonName.png)
+
+To fix the `UpdateGreeting` and `DeleteGreeting` methods, it uses the method `LoadByPersonName(string)` but since the `PersonName` property has changed to `Name`, the method `Greeting.LoadByPersonName(string)` has also changed to its name to `Greeting.LoadByName(string)`.
+
+Focus the cursor to the `Greeting.LoadByPersonName(string)` method and press **Ctrl + Space**, then select the `Greeting.LoadByName(string)` method.
+
+![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/06-Refactor-UpdateGreeting.png)
+
+![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/05-Refactor-DeleteGreeting.png)
+
+For other errors, you can fix it similarly by applying the steps mentioned above.
