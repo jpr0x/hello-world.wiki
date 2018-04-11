@@ -16,6 +16,10 @@ To rename the property `PersonName` to `Name` and `GreetingMessage` to `Message`
 
 3.  Run the **"HelloWorld"** application. Select **Debug > Start Debugging** or you can press **F5**.
 
-![Refactor-Compile Error](https://raw.githubusercontent.com/j-prox/hello-world/master/02-Refactor-DisplayGreetingsByPersonName-Error.png)
+![Refactor-Compile Error](https://raw.githubusercontent.com/j-prox/hello-world/master/02-ErrorList.png)
 
    Oopps! There are errors while compiling the project "HelloWorld".
+
+4.  Fix the codes that still uses the previous properties and previous methods. Click each error in the error list and you will go directly to the line of codes that needs to be fixed.
+
+![Refactor-Compile Error](https://raw.githubusercontent.com/j-prox/hello-world/master/02-Refactor-DisplayGreetingsByPersonName-Error.png)
