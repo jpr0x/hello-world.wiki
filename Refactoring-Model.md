@@ -15,3 +15,7 @@ To rename the property `PersonName` to `Name` and `GreetingMessage` to `Message`
 2. After implementing the code for refactoring the datastore model, next step is to generate the type-safe models based on the updated datastore model. See [generate type-safe models](https://github.com/j-prox/hello-world/wiki/Generating-Type-Safe-Model).
 
 3.  Run the **"HelloWorld"** application. Select **Debug > Start Debugging** or you can press **F5**.
+
+![Refactor](https://raw.githubusercontent.com/j-prox/hello-world/master/02-Refactor-Error-DisplayGreetingsByPersonName.png)
+
+   Oopps! There are errors while compiling the project "HelloWorld".
