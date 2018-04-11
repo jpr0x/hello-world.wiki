@@ -26,12 +26,10 @@ To rename the property `PersonName` to `Name` and `GreetingMessage` to `Message`
 
 ![Refactor-Compile Error](https://raw.githubusercontent.com/j-prox/hello-world/master/02-Refactor-DisplayGreetingsByPersonName-Error.png)
 
-To fix the code, focus the cursor to the code that needs to be fixed and press **Ctrl + Space** to display the available `Greeting` entity members and select the appropriate member to use.
-
 To fix the query in the `DisplayGreetingsByPersonName` method, focus the cursor to the `PersonName` and press **Ctrl + Space** to display the available `Greeting` entity members and select `Name`.
 
 ![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/03-Refactor-DisplayGreetingsByPersonName.png)
 
-For fixing the `GreetMessage` property, replace it with `Message` property.
+For fixing the `GreetMessage` property, replace it with the `Message` property.
 
-![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/03-Refactor-DisplayGreetingsByPersonName.png)
+![Fix](https://github.com/j-prox/hello-world/blob/master/04-Refactor-DisplayGreetingsByPersonName.png)
