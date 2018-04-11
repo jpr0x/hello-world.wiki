@@ -46,4 +46,8 @@ For the other errors, you can fix it similarly by applying the steps mentioned a
 
 After updating the codes, build the **"HelloWorld"** project to check if there are still errors.
 
-5.  After the errors have been fixed, now, run the **"HelloWorld"** application.
+5.  After the errors have been fixed, press **F5** to run the **"HelloWorld"** application.
+
+![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/05-Query-Neo-Result.png)
+
+Congratulations! You've successfully refactored the `Greeting` entity and your console application works perfectly again.
