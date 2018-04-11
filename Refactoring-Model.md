@@ -42,7 +42,7 @@ Focus the cursor to the `Greeting.LoadByPersonName(string)` method and press **C
 
 ![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/05-Refactor-DeleteGreeting.png)
 
-For other errors, you can fix it similarly by applying the steps mentioned above.
+For the other errors, you can fix it similarly by applying the steps mentioned above.
 
 After updating the codes, build the **"HelloWorld"** project to check if there are still errors.
 
