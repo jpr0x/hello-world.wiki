@@ -16,10 +16,12 @@ To rename the property `PersonName` to `Name` and `GreetingMessage` to `Message`
 
 3.  Run the **"HelloWorld"** application. Select **Debug > Start Debugging** or you can press **F5**.
 
+       Oopps! There are errors while compiling the "HelloWorld" project.
+
 ![Refactor-Compile Error](https://raw.githubusercontent.com/j-prox/hello-world/master/02-ErrorList.png)
 
-   Oopps! There are errors while compiling the project "HelloWorld".
+   Since the database meta-model has changed by generating the type-safe models, the `Greeting` entity properties have now changed its name from `PersonName` to `Name` and `GreetMessage` to `Message`. Now, you need to update the codes that use the previous properties.
 
-4.  Fix the codes that still uses the previous properties and previous methods. Click each error in the error list and you will go directly to the line of codes that needs to be fixed.
+4.  To fix the codes that still uses the previous properties and previous methods, click each item in the error list and you will go directly to the line of codes that needs to be fixed.
 
 ![Refactor-Compile Error](https://raw.githubusercontent.com/j-prox/hello-world/master/02-Refactor-DisplayGreetingsByPersonName-Error.png)
