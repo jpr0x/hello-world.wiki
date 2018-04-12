@@ -46,13 +46,13 @@ For the other errors, you can fix it similarly by applying the steps mentioned a
 
 After updating the codes, build the **"HelloWorld"** project to check if there are still errors.
 
-5.  Before running the application, perform this statement `MATCH (g:Greeting) RETURN g` in the Neo4j browser to check the current properties of the `Greeting` entity.
+5.  After the errors have been fixed, perform this statement `MATCH (g:Greeting) RETURN g` in the Neo4j browser to check the current properties of the `Greeting` entity.
 
 ![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/16-Before-Neo4j-Browser.png)
 
 As you can see, the `Greeting` property names are still `PersonName` and `GreetMessage`.
 
-6.  After the errors have been fixed, press **F5** to run the **"HelloWorld"** application.
+6.  Then, press **F5** to run the **"HelloWorld"** application.
 
 ![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/05-Query-Neo-Result.png)
 
