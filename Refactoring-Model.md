@@ -50,4 +50,10 @@ After updating the codes, build the **"HelloWorld"** project to check if there a
 
 ![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/05-Query-Neo-Result.png)
 
-Congratulations! You've successfully refactored the `Greeting` entity and your console application works perfectly again.
+Your console application works perfectly again.
+
+6.   In the Neo4j browser, perform this statement `MATCH (r:RefactorVersion) RETURN r` to verify that your upgrade script `Version 1.0.1` has successfully executed in the database.
+
+![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/15-Verfication.PNG)
+
+Congratulations! You've successfully executed your upgrade script and refactored the `Greeting` entity.
