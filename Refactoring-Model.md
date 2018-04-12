@@ -46,13 +46,19 @@ For the other errors, you can fix it similarly by applying the steps mentioned a
 
 After updating the codes, build the **"HelloWorld"** project to check if there are still errors.
 
-5.  After the errors have been fixed, press **F5** to run the **"HelloWorld"** application.
+5.  Before running the application, in the Neo4j browser, perform this statement `MATCH (g:Greeting) RETURN g` to check the current properties of the `Greeting` entity.
+
+![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/16-Before-Neo4j-Browser.png)
+
+As you can see, the `Greeting` property names are still `PersonName` and `GreetMessage`.
+
+6.  After the errors have been fixed, press **F5** to run the **"HelloWorld"** application.
 
 ![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/05-Query-Neo-Result.png)
 
 Your console application works perfectly again.
 
-6.   In the Neo4j browser, perform this statement `MATCH (r:RefactorVersion) RETURN r` to verify that your upgrade script `Version 1.0.1` has successfully executed in the database.
+7.   In the Neo4j browser, perform this statement `MATCH (r:RefactorVersion) RETURN r` to verify that your upgrade script `Version 1.0.1` has successfully executed in the database.
 
 ![Fix](https://raw.githubusercontent.com/j-prox/hello-world/master/15-Verfication.PNG)
 
