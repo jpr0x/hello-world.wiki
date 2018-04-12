@@ -8,7 +8,7 @@ To rename the property `PersonName` to `Name` and `GreetingMessage` to `Message`
 
 1. Create the `Upgrade1` method and implement the code for renaming the `Greeting` entity properties.
 
-**Important:** Don't forget to set a `Version` attribute for the `Upgrade1` method so that it will be included in the database update.
+**Important:** Don't forget to set a `Version` attribute for the `Upgrade1` method so that it will be included in the database update when running the application.
 
 ![Refactor](https://raw.githubusercontent.com/j-prox/hello-world/master/01-Refactor.png)
 
@@ -20,7 +20,7 @@ To rename the property `PersonName` to `Name` and `GreetingMessage` to `Message`
 
 ![Refactor-Compile Error](https://raw.githubusercontent.com/j-prox/hello-world/master/02-ErrorList.png)
 
-   Since the database meta-model has changed by generating the type-safe models, the `Greeting` entity properties have now changed its name from `PersonName` to `Name` and `GreetMessage` to `Message`. Now, you need to update the codes that use the previous properties.
+   Since the database meta-model has changed by generating the type-safe models, the `Greeting` entity properties have now changed its name from `PersonName` to `Name` and `GreetMessage` to `Message`. Now, you need to update the codes that still uses the previous properties.
 
 4.  To fix the errors, click each item in the error list and you will go directly to the line of codes that needs to be fixed.
 
@@ -34,7 +34,7 @@ For fixing the `GreetMessage` property, replace it with the `Message` property.
 
 ![Fix](https://github.com/j-prox/hello-world/blob/master/04-Refactor-DisplayGreetingsByPersonName.png)
 
-To fix the `UpdateGreeting` and `DeleteGreeting` methods, it uses the method `LoadByPersonName(string)` but since the `PersonName` property has changed to `Name`, the method `Greeting.LoadByPersonName(string)` has also changed to its name to `Greeting.LoadByName(string)`.
+To fix the `UpdateGreeting` and `DeleteGreeting` methods, it uses the method `LoadByPersonName(string)` but since the `PersonName` property has changed to `Name`, the method `Greeting.LoadByPersonName(string)` has also changed its name to `Greeting.LoadByName(string)`.
 
 Focus the cursor to the `Greeting.LoadByPersonName(string)` method and press **Ctrl + Space**, then select the `Greeting.LoadByName(string)` method.
 
