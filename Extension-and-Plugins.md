@@ -12,7 +12,7 @@ You can download Blueprint41 extension [here](https://github.com/j-prox/hello-wo
 # Plugins - What it does?
  
 Here are the required Neo4j plugins in order to run the Blueprint41 without errors:
-* APOC - "Awesome Procedures On Cypher". See [APOC: An Introduction to User-Defined Procedures and APOC](https://neo4j.com/blog/intro-user-defined-procedures-apoc).
-* Blueprint41
+* APOC (Awesome Procedures On Cypher). See [APOC: An Introduction to User-Defined Procedures and APOC](https://neo4j.com/blog/intro-user-defined-procedures-apoc).
+* Blueprint41 Plugin - contains Blueprint41 neo4j procedures (e.g [Functional ID](https://github.com/xirqlz/functionalid/blob/master/README.md))
 
 # Plugins - How to install?
