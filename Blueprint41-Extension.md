@@ -1,4 +1,4 @@
-# Blueprint41 Extension
+# What it does?
 
 * Blueprint41 extension contains a project template that helps to organized your projects and files in your solution.
 * Blueprint41 project template will create **"ProjectName.Generated"** and **"ProjectName.Model"** projects.
