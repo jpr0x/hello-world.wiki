@@ -19,5 +19,12 @@ Here are the required Neo4j plugins  for Blueprint41:
 * **Blueprint41 Plugin** - contains Blueprint41 neo4j procedures (e.g [Functional ID](https://github.com/xirqlz/functionalid/blob/master/README.md))
 
 ### Installation
-* Blueprint41 plugin [here](#).
+
+* Download Blueprint41 plugin [here](#).
 * Download APOC plugin [here](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_download_latest_release).
+
+1. After you've downloaded the plugins, stop the neo4j service.
+2. Put the plugins (jar-file) into your `<neo4j-home>\plugins` folder (e.g `C:\neo4j\plugins`).
+3. Start the neo4j service.
+
+**Important:** When using Neo4j 3.2 and above, security for procedures and functions has increased. To allow procedures, edit the configuration file `<neo4j-home>\conf\neo4j.conf` with `dbms.security.procedures.unrestricted=apoc.*,blueprint41.*`. See [neo4j APOC Procedures](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_notices).
