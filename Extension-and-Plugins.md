@@ -2,7 +2,7 @@
 
 * The Blueprint41 visual studio extension contains a project template that helps to organized your projects and items in your solution.
 * The project template will create **"{ProjectName}.Generated"** and **"{ProjectName}.Model"** projects.
-* **"{ProjectName}.Model"** project will contain your datastore model definition (Datastore.cs).
+* **"{ProjectName}.Model"** project will contain your datastore model definition (`Datastore.cs`).
 * **"{ProjectName}.Generated"** project will contain all the generated type-safe models based on the datastore model definition in the **"{ProjectName}.Model"** project.
 	
 # Extension - How to install?
@@ -16,3 +16,5 @@ Here are the required Neo4j plugins in order to run the Blueprint41 without erro
 * **Blueprint41 Plugin** - contains Blueprint41 neo4j procedures (e.g [Functional ID](https://github.com/xirqlz/functionalid/blob/master/README.md))
 
 # Plugins - How to install?
+* Download Blueprint41 plugin [here](#).
+* Get APOC plugin [here](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_download_latest_release).
