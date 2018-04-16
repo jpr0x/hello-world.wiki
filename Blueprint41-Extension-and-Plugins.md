@@ -1,7 +1,10 @@
-# What it does?
+# Blueprint41 Extension - What it does?
 
 * Blueprint41 extension contains a project template that helps to organized your projects and files in your solution.
 * Blueprint41 project template will create **"ProjectName.Generated"** and **"ProjectName.Model"** projects.
 * **"ProjectName.Model"** project will contain your datastore model definition.
 * **"ProjectName.Generated"** project will contain all the generated type-safe models based on the datastore model definition in your **"ProjectName.Model"** project.
 	
+# Blueprint41 Extension - How to install?
+
+# Plugins
