@@ -17,4 +17,4 @@ Here are the required Neo4j plugins in order to run the Blueprint41 without erro
 
 # Plugins - How to install?
 * Download Blueprint41 plugin [here](#).
-* Get APOC plugin [here](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_download_latest_release).
+* Download APOC plugin [here](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_download_latest_release).
