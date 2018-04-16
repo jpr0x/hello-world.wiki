@@ -7,6 +7,8 @@
 	
 # Extension - How to install?
 
+You can download Blueprint41 extension [here](https://github.com/j-prox/hello-world/blob/master/Blueprint41ProjectTemplate.vsix?raw=true).
+
 # Plugins - What it does?
 
 # Plugins - How to install?
