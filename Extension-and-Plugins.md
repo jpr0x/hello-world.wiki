@@ -9,6 +9,18 @@
 
 You can download Blueprint41 visual studio extension [here](https://github.com/j-prox/hello-world/blob/master/Blueprint41ProjectTemplate.vsix?raw=true).
 
+1. Installing Blueprint41 visual studio extension.
+
+![01-Blueprint41-VSIX](https://raw.githubusercontent.com/j-prox/hello-world/master/01-Blueprint41-VSIX.png)
+
+2. Updating configuration for Visual Studio.
+
+![01-Blueprint41-VSIX](https://raw.githubusercontent.com/j-prox/hello-world/master/02-Blueprint41-VSIX.png)
+
+3. Installation Complete.
+
+![01-Blueprint41-VSIX](https://raw.githubusercontent.com/j-prox/hello-world/master/03-Blueprint41-VSIX.png)
+
 ***
 
 # Neo4j Plugins
@@ -27,4 +39,4 @@ Here are the required Neo4j plugins  for Blueprint41:
 2. Put the plugins (jar-file) into your `<neo4j-home>\plugins` folder (e.g `C:\neo4j\plugins`).
 3. Start the neo4j service.
 
-**Important:** When using Neo4j 3.2 and above, security for procedures and functions has increased. To allow procedures, edit the configuration file `<neo4j-home>\conf\neo4j.conf` with `dbms.security.procedures.unrestricted=apoc.*,blueprint41.*`. See [neo4j APOC Procedures](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_notices).
+**Important:** When using Neo4j 3.2 and above, security for procedures and functions has increased. To allow procedures, edit the configuration file `<neo4j-home>\conf\neo4j.conf` with `dbms.security.procedures.unrestricted=apoc.*,blueprint41.*`. See [Neo4j APOC Procedures](https://neo4j-contrib.github.io/neo4j-apoc-procedures/#_notices).
