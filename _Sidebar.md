@@ -15,8 +15,8 @@
   * [Refactoring Model](https://github.com/xirqlz/blueprint41/wiki/Refactoring-Model)
 
 
-### Graph Modeller Tool
-* [What is Graph Modeller Tool?](#)
+### Graph Modeller
+* [What is Graph Modeller?](#)
 * [What is the use of Graph Modeller Tool in Blueprint41?](#)
 * [Getting Started](#)
   * [What is Model?](#)
