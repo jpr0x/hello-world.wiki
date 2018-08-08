@@ -1,2 +1,2 @@
-# What is Graph Modeller Tool? 
+# What is Graph Modeller? 
 Graph Modeller is a tool that allows developers to model their graph model. This tool also enables non-developers to give feedback about the model to check if it really represents the model of their business to improve the quality of the model.
