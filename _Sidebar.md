@@ -19,7 +19,7 @@
 * [What is Graph Modeller Tool?](#)
 * [What is the use of Graph Modeller Tool in Blueprint41?](#)
 * [Getting Started](#)
-  * [What is Model/SubModel?](#)
+  * [What is Model?](#)
     * [Defining your first model](#)
   * [What is Entity?](#)
   * [Entity Types](#)
