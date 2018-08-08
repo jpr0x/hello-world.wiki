@@ -22,7 +22,7 @@
   * [What is Model/SubModel?](#)
     * [Defining your first model](#)
   * [What is Entity?](#)
-  * [What are the different entity types?](#)
+  * [Entity Types](#)
   * [Creating Entities](#)
     * [Normal Entity](#)
        * [What is FunctionalId?](#)
