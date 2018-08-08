@@ -8,6 +8,6 @@ Graph Modeller can:
 * Compare the current database meta-model against the nice to have meta-model
 * Generate code to upgrade the database in a consistent manner
 
-[Download](#) the Graph Modeller and [get started](#).
+[Download](#) the Graph Modeller and [get started](https://github.com/j-prox/hello-world/wiki/Getting-Started-with-Graph-Modeller-Tool).
 
-### Next : [Get Started](#)
+### Next : [Get Started](https://github.com/j-prox/hello-world/wiki/Getting-Started-with-Graph-Modeller-Tool)
