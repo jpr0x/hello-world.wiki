@@ -1,7 +1,7 @@
 ### Blueprint41
 * [What is Blueprint41 and why do I need it?](https://github.com/xirqlz/blueprint41/wiki)
 * [Extension and Plugins](https://github.com/xirqlz/blueprint41/wiki/Extension-and-Plugins)
-* [Getting Started With Blueprint41](https://github.com/xirqlz/blueprint41/wiki/Getting-Started)
+* [Getting Started](https://github.com/xirqlz/blueprint41/wiki/Getting-Started)
   * [Create a Hello World project](https://github.com/xirqlz/blueprint41/wiki/Hello-World)
   * [Create an Entity](https://github.com/xirqlz/blueprint41/wiki/Creating-Entity)
   * [Generate Type-Safe Model](https://github.com/xirqlz/blueprint41/wiki/Generating-Type-Safe-Model)
@@ -18,7 +18,7 @@
 ### Graph Modeller Tool
 * [What is Graph Modeller Tool?](#)
 * [What is the use of Graph Modeller Tool in Blueprint41?](#)
-* [Getting Started With Graph Modeller Tool](#)
+* [Getting Started](#)
   * [What is Model/SubModel?](#)
     * [Defining your first model](#)
   * [What is Entity?](#)
