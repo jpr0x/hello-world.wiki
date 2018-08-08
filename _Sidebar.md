@@ -29,5 +29,5 @@
     * [Virtual Entity](#)
     * [StaticData Entity](#)
        * [Manage StaticData](#)
-  * [What is Entity relationship?](#)
+  * [Entity Relationships](#)
     * [Create Relationships between entities](#)
