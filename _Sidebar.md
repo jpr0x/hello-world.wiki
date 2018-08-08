@@ -26,7 +26,7 @@
   * [Creating Entities](#)
     * [Normal Entity](#)
     * [Abstract Entity](#)
-    * [Abstract-Virtual Entity](#)
+    * [Virtual Entity](#)
     * [StaticData Entity](#)
        * [Manage StaticData](#)
   * [What is Entity relationship?](#)
