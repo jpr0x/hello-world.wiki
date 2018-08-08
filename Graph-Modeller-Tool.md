@@ -7,3 +7,5 @@ Graph Modeller can:
 * Generate code based on the model
 * Compare the current database meta-model against the nice to have meta-model
 * Generate code to upgrade the database in a consistent manner
+
+[Get started](#) with Graph Modeller.
