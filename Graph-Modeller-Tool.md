@@ -9,3 +9,5 @@ Graph Modeller can:
 * Generate code to upgrade the database in a consistent manner
 
 [Download](#) the Graph Modeller and [get started](#).
+
+### Next : [Get Started](#)
