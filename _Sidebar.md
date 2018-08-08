@@ -18,7 +18,7 @@
 ### Graph Modeller
 * [What is Graph Modeller?](#)
 * [What is the use of Graph Modeller Tool in Blueprint41?](#)
-* [Getting Started](#)
+* [Getting Started](https://github.com/j-prox/hello-world/wiki/Getting-Started-with-Graph-Modeller-Tool)
   * [What is Model?](#)
     * [Defining your model](#)
   * [What is Entity?](#)
