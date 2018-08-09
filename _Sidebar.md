@@ -21,7 +21,6 @@
   * [What is Model?](https://github.com/j-prox/hello-world/wiki/Getting-Started-with-Graph-Modeller-Tool#what-is-model)
   * [Entity Types](https://github.com/j-prox/hello-world/wiki/Getting-Started-with-Graph-Modeller-Tool#types-of-entity)
   * [Defining model](https://github.com/j-prox/hello-world/wiki/Getting-Started-with-Graph-Modeller-Tool#defining-your-first-model)
-
   * [Creating Entities](https://github.com/j-prox/hello-world/wiki/Getting-Started-with-Graph-Modeller-Tool#creating-entities)
     * [Normal Entity](#)
     * [Abstract Entity](#)
