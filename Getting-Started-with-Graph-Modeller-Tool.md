@@ -14,6 +14,13 @@ There are two types of models (main and sub-models).
 * The main model contains all the entities and relationships.
 * The sub-models allows you to add the specific entities and relationships to limit the display.
 
+On Blueprint41, nodes are represented as entities. 
+
+### Types of Entity
+* Abstract Entity
+* Vistual Entity
+* StaticData Entity
+
 You can get started using the Graph Modeller tool by following these step-by-step tutorials.
 
 ## Defining Your First Model
@@ -25,11 +32,5 @@ You can get started using the Graph Modeller tool by following these step-by-ste
 2. Select a destination to save your model as an XML file.
 
 ![Save Model](https://raw.githubusercontent.com/j-prox/hello-world/master/02-GraphModeller.png)
-
-On Blueprint41, nodes are represented as entities. There are different types of entity (Abstract, Virtual and StaticData).
-
-* Abstract Entity
-* Vistual Entity
-* StaticData Entity
 
 ## Creating Entities
