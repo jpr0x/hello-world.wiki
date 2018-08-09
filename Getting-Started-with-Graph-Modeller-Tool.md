@@ -6,7 +6,7 @@ Before we begin, there are some terms that we need to know.
 
 ## What is Model?
 
-The model represents the future desired database model.
+A model represents the future desired database model.
 
 The Graph Modeller helps you maintain the models explicitly in a metadata format.
 There are two types of models (main and sub-models).
