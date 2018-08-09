@@ -17,6 +17,7 @@ There are two types of models (main and sub-models).
 On Blueprint41, nodes are represented as entities. 
 
 ### Types of Entity
+
 * Abstract Entity
 * Vistual Entity
 * StaticData Entity
