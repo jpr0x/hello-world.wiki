@@ -19,6 +19,7 @@ You can get started using the Graph Modeller tool by following these step-by-ste
 ## Defining Your First Model
 
 1. Open the **Blueprint41 Graph Modeller** tool and select **File > New** from the menu bar or you can click the **New** button.
+
 ![New Model](https://raw.githubusercontent.com/j-prox/hello-world/master/01-GraphModeller.png)
 
 2. Select a destination to save your model as an XML file.
