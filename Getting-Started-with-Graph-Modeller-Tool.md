@@ -16,7 +16,7 @@ There are two types of models (main and sub-models).
 
 On Blueprint41, nodes are represented as entities. 
 
-### Types of Entity
+## Types of Entity
 * **Normal Entity** - it is the basic entity and it can't be used as a base entity
 * **Abstract Entity** - it can be used as a base entity
 * **Virtual Entity** - it can be used as a base entity but it can't be stored in the graph database
