@@ -18,4 +18,8 @@ You can get started using the Graph Modeller tool by following these step-by-ste
 
 ## Defining Your First Model
 
-Open the Blueprint41 Graph Modeller tool and select File > New from the menu bar or you can click the New button.
+1. Open the **Blueprint41 Graph Modeller** tool and select **File > New** from the menu bar or you can click the **New** button.
+
+2. Select a destination to save your model as an XML file.
+
+## Creating Entities
