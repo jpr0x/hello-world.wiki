@@ -12,7 +12,7 @@ The Graph Modeller helps you maintain the models explicitly in a metadata format
 
 There are two types of models (main and sub-models).
 * The main model contains all the entities and relationships.
-* You can create sub-models to limit the display of the entities and relationships.
+* The sub-models allows you to add the specific entities and relationships to limit the display.
 
 You can get started using the Graph Modeller tool by following these step-by-step tutorials.
 
