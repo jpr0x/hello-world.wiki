@@ -20,7 +20,6 @@
 * [Getting Started](https://github.com/j-prox/hello-world/wiki/Getting-Started-with-Graph-Modeller-Tool)
   * [What is Model?](#)
     * [Defining your model](#)
-  * [What is Entity?](#)
   * [Entity Types](#)
   * [Creating Entities](#)
     * [Normal Entity](#)
