@@ -26,4 +26,10 @@ You can get started using the Graph Modeller tool by following these step-by-ste
 
 ![Save Model](https://raw.githubusercontent.com/j-prox/hello-world/master/02-GraphModeller.png)
 
+On Blueprint41, nodes are represented as entities. There are different types of entity (Abstract, Virtual and StaticData).
+
+* Abstract Entity
+* Vistual Entity
+* StaticData Entity
+
 ## Creating Entities
