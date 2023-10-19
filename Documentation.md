@@ -1,4 +1,7 @@
 ## Start Window
+
+![Project Settings](https://raw.githubusercontent.com/jpr0x/hello-world/master/img/StartWindow/Connections.png)
+
 The **New** button is for creating a new comparison project.
 
 The **Import** button is for opening an already existing project.
@@ -8,6 +11,8 @@ The **Import** button is for opening an already existing project.
 To set up the project’s **Connection Settings**, see [Connection Settings](#).
 
 ## Mapping
+
+![Mapping](https://raw.githubusercontent.com/jpr0x/hello-world/master/img/Mapping/MappingTab.png)
 
 The **Keys** panel is for setting up identifiers of your nodes and relationships. See [Keys](#).
 
