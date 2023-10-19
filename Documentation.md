@@ -20,9 +20,9 @@ The **Labels (Exclude)** panel is for excluding labels in mapping. See [Labels](
 
 The **Entity** panel is for mapping out nodes and relationships between the two databases. See [Entity Mapping](#).
 
-The **Properties** panel will show the properties of the selected node or relationship in the entity panel. See [Properties](#).
+The **Properties** panel shows the properties of the selected node or relationship in the entity panel. See [Properties](#).
 
-The **Compare** button will start the compare process and will open the compare tab to show the comparison details.
+The **Compare** button starts the compare process and will open the compare tab.
 
 ## Compare
 
@@ -40,6 +40,6 @@ The **Sync Preview** button will display the Sync Preview tab.
 
 The **Items to Sync** panel displays the items and its related entities that will be synced to the other database.
 
-The **Generate preview** button will generate the scripts to be used for synchronization and will detect the possible sync issues.
+The **Generate preview** button generates the scripts to be used for synchronization and detects the possible sync issues.
 
-The **Sync** button will start the synchronization process.
+The **Sync** button starts the synchronization process.
