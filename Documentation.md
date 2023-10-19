@@ -16,7 +16,13 @@ The **Entity** panel is for mapping out nodes and relationships between the two 
 The **Properties** panel will show the properties of the selected node or relationship in the entity panel. See [Properties](#).
 
 The **Compare** button will start the compare process and will open the compare tab to show the comparison details.
+
 ## Compare
 
+The **Statistics** panel displays the result of the comparison of databases.
+
+The **Items** panel displays the items with the selected entity.
+
+The **Properties** panel displays the properties of the selected item.
 
 ## Sync
