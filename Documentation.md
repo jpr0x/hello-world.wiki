@@ -30,3 +30,5 @@ The **Properties** panel displays the properties of the selected item.
 ## Sync
 
 The **Items to Sync** panel displays the items and its related entities that will be synced to the other database.
+
+The **Generate preview** button will generate the scripts to be used for synchronization and will detect the possible sync issues.
