@@ -7,6 +7,13 @@ The **Import** button is for opening an already existing project.
 
 ## Mapping
 
+The **Keys** panel is for setting up identifiers of your nodes and relationships. See [Keys](#).
+
+The **Labels (Exclude)** panel is for excluding labels in mapping. See [Labels](#).
+
+The **Entity** panel is for mapping out nodes and relationships between the two databases. See [Entity Mapping](#).
+
+The **Properties** panel will show the properties of the selected node or relationship in the Entity panel. See [Properties](#).
 
 ## Compare
 
