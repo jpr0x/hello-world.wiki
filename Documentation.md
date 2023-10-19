@@ -26,6 +26,8 @@ The **Compare** button will start the compare process and will open the compare 
 
 ## Compare
 
+[https://raw.githubusercontent.com/jpr0x/hello-world/master/img/Compare/CompareTab.png](Compare)
+
 The **Statistics** panel displays the result of the comparison of databases.
 
 The **Items** panel displays the items with the selected entity.
