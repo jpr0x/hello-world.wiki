@@ -34,6 +34,8 @@ The **Items** panel displays the items with the selected entity.
 
 The **Properties** panel displays the properties of the selected item.
 
+The **Sync Preview** button will display the Sync Preview tab.
+
 ## Sync
 
 The **Items to Sync** panel displays the items and its related entities that will be synced to the other database.
