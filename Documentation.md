@@ -26,7 +26,7 @@ The **Compare** button will start the compare process and will open the compare 
 
 ## Compare
 
-[https://raw.githubusercontent.com/jpr0x/hello-world/master/img/Compare/CompareTab.png](Compare)
+![Compare](https://raw.githubusercontent.com/jpr0x/hello-world/master/img/Compare/CompareTab.png)
 
 The **Statistics** panel displays the result of the comparison of databases.
 
