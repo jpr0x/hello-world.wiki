@@ -1,3 +1,4 @@
+## Start Window
 ## Mapping
 ## Compare
-## Synchronization
+## Sync
