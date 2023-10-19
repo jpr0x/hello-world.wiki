@@ -3,7 +3,7 @@ The **New** button is for creating a new comparison project.
 
 The **Import** button is for opening an already existing project.
 
-> Note: Projects can be exported by clicking on the three dots beside the project item and clicking **Export** on Recent Projects panel.
+> Note: Projects can be exported by clicking on the three dots beside the project item and clicking **Export** on the Recent Projects panel.
 
 To set up the project’s **Connection Settings**, see [Connection Settings](#).
 
@@ -28,3 +28,5 @@ The **Items** panel displays the items with the selected entity.
 The **Properties** panel displays the properties of the selected item.
 
 ## Sync
+
+The **Items to Sync** panel displays the items and its related entities that will be synced to the other database.
