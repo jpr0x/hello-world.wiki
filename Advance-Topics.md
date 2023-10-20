@@ -1,11 +1,11 @@
-## Keys Best Practice
+## Keys
 
 ### Composite Keys 
 
 ***
 
 
-## Labels Best Practice
+## Exclude Labels
 
 ***
 
