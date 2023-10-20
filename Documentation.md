@@ -1,4 +1,4 @@
-## Getting Started
+## Projects
 
 ![Project Settings](https://raw.githubusercontent.com/jpr0x/hello-world/master/img/StartWindow/Connections.png)
 
