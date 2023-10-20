@@ -6,5 +6,5 @@
   * [Sync](https://github.com/jpr0x/hello-world/wiki/Sync)
 * [Advance Topics](https://github.com/jpr0x/hello-world/wiki/Advance-Topics)
   * [Keys](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#keys)
-  * [Exclude Labels](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#exclude-labels)
+  * [Labels](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#labels)
   * [Entity Mapping](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#entity-mapping-advance)
