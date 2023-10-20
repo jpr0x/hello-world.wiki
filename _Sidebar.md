@@ -1,6 +1,6 @@
 * [Introduction](https://github.com/jpr0x/hello-world/wiki)
 * [Documentation](https://github.com/jpr0x/hello-world/wiki/Documentation)
-  * [Start Window](https://github.com/jpr0x/hello-world/wiki/Documentation#start-window)
+  * [Getting Started](https://github.com/jpr0x/hello-world/wiki/Documentation#start-window)
   * [Mapping](https://github.com/jpr0x/hello-world/wiki/Documentation#mapping)
   * [Compare](https://github.com/jpr0x/hello-world/wiki/Documentation#compare)
   * [Sync](https://github.com/jpr0x/hello-world/wiki/Documentation#sync)
