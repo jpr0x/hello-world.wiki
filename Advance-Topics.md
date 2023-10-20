@@ -1,4 +1,4 @@
-## Keys
+# Keys
 
 A **Key** is a unique identifier for each node or relationship.
 
@@ -10,7 +10,7 @@ Type the key name and click **`+`** or press **`Enter`**.
 
 ![Input Keys](https://raw.githubusercontent.com/jpr0x/hello-world/master/img/Mapping/Keys_Input.png)
 
-### Composite Keys 
+## Composite Keys 
 
 **Composite keys** are a collection of keys separated by the following separators: 
 * `+`  plus 
