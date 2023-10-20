@@ -7,4 +7,4 @@
 * [Advance Topics](https://github.com/jpr0x/hello-world/wiki/Advance-Topics)
   * [Keys](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#keys)
   * [Exclude Labels](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#exclude-labels)
-  * [Entity Mapping Advance](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#entity-mapping-advance)
+  * [Entity Mapping](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#entity-mapping-advance)
