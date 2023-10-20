@@ -37,6 +37,8 @@ To exclude specific labels from mapping and comparing database, go to the **Labe
 
 Go to the **Mapping > Labels (Exlcuded)** panel, type the label you wish to exclude and click **`+`** or press **`Enter`**.
 
+![Exclude Labels](https://raw.githubusercontent.com/jpr0x/hello-world/master/img/Mapping/Labels_Input.png)
+
 ***
 
 ## Entity Mapping
