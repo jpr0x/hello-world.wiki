@@ -6,7 +6,7 @@ HelloWorld requires the APOC plugin for Neo4j. See [APOC Installation](https://n
 
 # Overview 
 
-* [Start Window](https://github.com/jpr0x/hello-world/wiki/Documentation#start-window) - Create/Open comparison project.
-* [Mapping](https://github.com/jpr0x/hello-world/wiki/Documentation#mapping) - Configure both databases.
-* [Compare](https://github.com/jpr0x/hello-world/wiki/Documentation#compare) - Compare database items.
-* [Sync](https://github.com/jpr0x/hello-world/wiki/Documentation#sync) - Synchronize database.
+* [Start Window](https://github.com/jpr0x/hello-world/wiki/Documentation#start-window) **-** Create/Open comparison project.
+* [Mapping](https://github.com/jpr0x/hello-world/wiki/Documentation#mapping) **-** Configure both databases.
+* [Compare](https://github.com/jpr0x/hello-world/wiki/Documentation#compare) **-** Compare database items.
+* [Sync](https://github.com/jpr0x/hello-world/wiki/Documentation#sync) **-** Synchronize database.
