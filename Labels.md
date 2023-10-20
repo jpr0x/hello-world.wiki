@@ -1,3 +1,5 @@
+# Labels
+
 A **Label** is a name or identifier to a node or a relationship in a Neo4j database.
 
 To exclude specific labels from mapping and comparing database, go to the **Labels (Exlcuded)** panel and type the label name and click **`+`** or press **`Enter`**.
