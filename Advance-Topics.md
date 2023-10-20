@@ -1,3 +1,15 @@
 ## Keys Best Practice
+
+### Composite Keys 
+
+***
+
+
 ## Labels Best Practice
-## Entity Mapping Advance
+
+***
+
+## Entity Status
+### Mapped Entities 
+### Partially Mapped Entities
+### Unmapped Entities
