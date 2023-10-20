@@ -8,6 +8,12 @@ Type the key name and click **`+`** or press **`Enter`**.
 
 ### Composite Keys 
 
+Composite keys are a collection of keys separated by the following separators: 
+* `+`  plus 
+* `,`  comma
+* `:`  colon
+* `;`  semicolon
+
 ***
 
 
