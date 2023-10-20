@@ -5,6 +5,6 @@
   * [Compare](https://github.com/jpr0x/hello-world/wiki/Documentation#compare)
   * [Sync](https://github.com/jpr0x/hello-world/wiki/Documentation#sync)
 * [Advance Topics](https://github.com/jpr0x/hello-world/wiki/Advance-Topics)
-  * [Keys Best Practice](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#keys-best-practice)
-  * [Labels Best Practice](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#labels-best-practice)
+  * [Keys](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#keys)
+  * [Exclude Labels](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#exclude-labels)
   * [Entity Mapping Advance](https://github.com/jpr0x/hello-world/wiki/Advance-Topics#entity-mapping-advance)
