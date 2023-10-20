@@ -1,3 +1,3 @@
-## Default Keys
-## Labels
-## Dynamic/Static Properties
+## Keys Best Practice
+## Labels Best Practice
+## Entity Mapping Advance
