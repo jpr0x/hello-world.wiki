@@ -10,6 +10,8 @@ The **Import** button is for opening an already existing project.
 
 To set up the project’s **Connection Settings**, see [Connection Settings](#).
 
+***
+
 ## Mapping
 
 ![Mapping](https://raw.githubusercontent.com/jpr0x/hello-world/master/img/Mapping/MappingTab.png)
@@ -24,6 +26,8 @@ The **Properties** panel shows the properties of the selected node or relationsh
 
 The **Compare** button starts the compare process and will open the compare tab.
 
+***
+
 ## Compare
 
 ![Compare](https://raw.githubusercontent.com/jpr0x/hello-world/master/img/Compare/CompareTab.png)
@@ -35,6 +39,8 @@ The **Items** panel displays the items with the selected entity.
 The **Properties** panel displays the properties of the selected item.
 
 The **Sync Preview** button will display the Sync Preview tab.
+
+***
 
 ## Sync
 
